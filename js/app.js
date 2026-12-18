@@ -152,7 +152,7 @@ roleSelect.addEventListener('change', (e) => {
 
 optimizeBtn.addEventListener('click', optimizeGearSetHandler);
 saveBtn.addEventListener('click', saveHandler);
-loadBtn.addEventListener('click', loadBtn);
+loadBtn.addEventListener('click', loadHandler);
 
 // --- Initial Render ---
 renderGearGrid();
