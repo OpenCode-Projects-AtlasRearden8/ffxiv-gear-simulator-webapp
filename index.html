@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FFXIV Gear Simulator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>FFXIV Gear Simulator</h1>
+    <p>Static web app for FFXIV players to simulate gear swaps, calculate stat weights, and optimize sets.</p>
+  </header>
+
+  <main>
+    <section id="gear-section">
+      <h2>Gear Set Manager</h2>
+      
+      <div class="form-group">
+        <label>Job Role:</label>
+        <select id="role-select">
+          <option value="dps">DPS</option>
+          <option value="tank">Tank</option>
+          <option value="healer">Healer</option>
+          <option value="gatherer">Gatherer</option>
+          <option value="crafter">Crafter</option>
+        </select>
+      </div>
+
+      <div class="gear-grid" id="gear-grid">
+        <!-- Gear items will be rendered here -->
+      </div>
+
+      <div class="-actions">
+        <button id="optimize-btn" class="btn-primary">Optimize Set</button>
+        <button id="save-btn" class="btn-secondary">Save to Browser</button>
+        <button id="load-btn" class="btn-secondary">Load from Browser</button>
+      </div>
+
+      <div id="results" class="results-panel" style="display: none;">
+        <h3>Optimization Results</h3>
+        <p>Best set: <span id="best-set-name">—</span></p>
+        <p>Stat weights:</p>
+        <ul>
+          <li>Critical Hit: <span id="crit-weight">—</span>%</li>
+          <li>Determination: <span id="det-weight">—</span>%</li>
+          <li>Direct Hit: <span id="dht-weight">—</span>%</li>
+          <li>Spell Speed: <span id="ss-weight">—</span>%</li>
+        </ul>
+        <p>Overall weight: <span id="overall-weight">—</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>MIT License. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+    <p>Fan tool, no game assets. Not affiliated with Square Enix.</p>
+  </footer>
+
+  <script type="module" src="js/gear-math.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

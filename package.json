@@ -1,0 +1,11 @@
+{
+  "name": "ffxiv-gear-simulator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Static web app for FFXIV players to simulate gear swaps, calculate stat weights, and optimize sets for raids, PvP, gathering, and crafting.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  }
+}
